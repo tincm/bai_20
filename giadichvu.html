@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giá Dịch Vụ</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    margin:0;
+    text-align:center;
+}
+
+/* MENU */
+.menu{
+    background:#2f4f6f;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index: 1000; /* Đảm bảo menu luôn nằm trên cùng khi phóng to ô */
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    padding:8px 15px;
+}
+
+.menu a:hover{
+    background:#5f8fb5;
+    border-radius:5px;
+}
+
+/* tiêu đề */
+h1{
+    margin-top:30px;
+}
+
+/* khung bảng */
+.banggia{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+/* từng gói */
+.goi{
+    width:260px;
+    padding:20px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    background:#f9f9f9;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    /* SỬA LỖI: Chuyển transition vào đây để mượt cả khi di chuột vào VÀ ra */
+    transition: all 0.3s ease; 
+    box-sizing: border-box; /* Đảm bảo padding không làm thay đổi kích thước thực tế */
+}
+
+/* tiêu đề gói */
+.goi h3{
+    color:#1d3557;
+}
+
+/* giá tiền */
+.gia{
+    color:red;
+    font-weight:bold;
+}
+
+/* hiệu ứng hover */
+.goi:hover{
+    transform:scale(1.05);
+    /* SỬA LỖI: Thêm đổ bóng đậm hơn để tạo chiều sâu khi phóng to */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border-color: #1d3557;
+}
+
+.section{
+margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+<a href="index.html">Trang Chủ</a>
+<a href="giadichvu.html">Giá Dịch Vụ</a>
+<a href="tuyendung.html">Tuyển Dụng</a>
+<a href="dangky.html">Đăng Ký</a>
+</div>
+
+<h1>Giá Dịch Vụ</h1>
+<p>Dịch vụ quản trị mạng</p>
+
+<div class="section">
+<h2>Bảng Giá Dịch Vụ Quản Trị Mạng Chuyên Nghiệp</h2>
+
+<div class="banggia">
+
+<div class="goi">
+<h3>Gói Cơ Bản (Remote)</h3>
+<p>Dưới 15 máy tính</p>
+<p>Hỗ trợ TeamViewer / UltraView</p>
+<p>Cấu hình Wifi, Router</p>
+<p>Quét virus hàng tuần</p>
+<p>Phản hồi 2 giờ</p>
+<p class="gia">1.500.000đ/tháng</p>
+</div>
+
+<div class="goi">
+<h3>Gói Tiêu Chuẩn (Onsite)</h3>
+<p>15 - 50 máy tính</p>
+<p>Kỹ thuật tận nơi</p>
+<p>VLAN, Firewall, VPN</p>
+<p>Sao lưu dữ liệu</p>
+<p>Phản hồi 1 giờ</p>
+<p class="gia">5.000.000đ/tháng</p>
+</div>
+
+<div class="goi">
+<h3>Gói Chuyên Sâu (24/7)</h3>
+<p>Không giới hạn</p>
+<p>Kỹ thuật viên trực</p>
+<p>Server & Cloud</p>
+<p>Giám sát an ninh</p>
+<p>Xử lý ngay</p>
+<p class="gia">Liên hệ báo giá</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Bảng Giá Dịch Vụ Bảo Mật Hệ Thống & ATTT 2025</h2>
+
+<div class="banggia">
+
+<div class="goi">
+<h3>Standard (SME)</h3>
+<p>Quét lỗ hổng</p>
+<p>Kiểm thử xâm nhập</p>
+<p>Phòng chống DDoS</p>
+<p>Phòng thủ Cloud</p>
+<p>Phản hồi 4 giờ</p>
+<p class="gia">8.000.000 VNĐ</p>
+</div>
+<div class="goi">
+<h3>Professional (Business)</h3>
+<p>Quét hệ thống nâng cao</p>
+<p>Anti-DDoS</p>
+<p>WAF & bảo mật Web</p>
+<p>Phân tích log</p>
+<p>Phản hồi 1 giờ</p>
+<p class="gia">20.000.000 VNĐ</p>
+</div>
+
+<div class="goi">
+<h3>Enterprise (SOC 24/7)</h3>
+<p>Giám sát bảo mật AI</p>
+<p>Zero Trust</p>
+<p>Red Teaming</p>
+<p>Phản ứng sự cố</p>
+<p>Ưu tiên 15 phút</p>
+<p class="gia">Liên hệ / Tùy chỉnh</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Bảng Giá Dịch Vụ Quản Trị & Bảo Trì Hệ Thống 2025</h2>
+
+<div class="banggia">
+
+<div class="goi">
+<h3>Gói Tiêu Chuẩn (SME)</h3>
+<p>Dưới 15 PC</p>
+<p>Cấu hình Wifi/Modem</p>
+<p>Sao lưu dữ liệu</p>
+<p>Quét virus</p>
+<p class="gia">2.000.000 VNĐ</p>
+</div>
+
+<div class="goi">
+<h3>Gói Nâng Cao (Business)</h3>
+<p>15 - 50 PC</p>
+<p>VLAN, VPN, Firewall</p>
+<p>Cloud Backup</p>
+<p>Cập nhật Patch</p>
+<p class="gia">7.000.000 VNĐ</p>
+</div>
+
+<div class="goi">
+<h3>Gói Toàn Diện (Enterprise)</h3>
+<p>Hybrid Cloud</p>
+<p>Giám sát 24/7</p>
+<p>Disaster Recovery</p>
+<p>SOC & Threat Hunting</p>
+<p class="gia">Liên hệ báo giá</p>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
